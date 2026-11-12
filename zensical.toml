@@ -118,8 +118,9 @@ nav = [
       { "Synopsys" = [
         {"Tools" = "tool-guides/synopsys/synopsys-tools.md"},
       ]},
-      { "AMD/Xilinx" = [
+      { "AMD" = [
         {"Tools" = "tool-guides/amd-xilinx/xilinx-tools.md"},
+        {"Vivado" = "tool-guides/amd-xilinx/vivado-install.md"},
       ]},
   ]},
   { "Jobs" =  [
