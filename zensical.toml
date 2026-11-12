@@ -119,8 +119,11 @@ nav = [
         {"Tools" = "tool-guides/synopsys/synopsys-tools.md"},
       ]},
       { "AMD" = [
-        {"Tools" = "tool-guides/amd-xilinx/xilinx-tools.md"},
-        {"Vivado" = "tool-guides/amd-xilinx/vivado-install.md"},
+        {"Tools" = "tool-guides/amd/xilinx-tools.md"},
+        {"Vivado" = "tool-guides/amd/vivado-install.md"},
+      ]},
+      { "Linux" = [
+        {"Tools" = "tool-guides/linux/linux-tools.md"},
       ]},
   ]},
   { "Jobs" =  [

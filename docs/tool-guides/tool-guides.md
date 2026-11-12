@@ -25,13 +25,29 @@ icon: lucide/rocket
 
     ---
 
-    [:octicons-arrow-right-24: Read more](amd-xilinx/xilinx-tools.md)
+    [:octicons-arrow-right-24: Read more](amd/xilinx-tools.md)
 
 
 - :material-hammer:{ .lg .middle } __Install Vivado__
 
     ---
 
-    [:octicons-arrow-right-24: Read more](amd-xilinx/vivado-install.md)
+    [:octicons-arrow-right-24: Read more](amd/vivado-install.md)
 
 </div>
+
+
+## EDA
+
+<div class="grid cards" markdown>
+
+- :material-hammer:{ .lg .middle } __Linux Workstation__
+
+    ---
+
+    [:octicons-arrow-right-24: Read more](linux/linux-tools.md)
+
+
+
+</div>
+
