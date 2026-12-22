@@ -124,6 +124,9 @@ nav = [
       ]},
       { "Linux" = [
         {"Tools" = "tool-guides/linux/linux-tools.md"},
+        {"RustDesk" = "tool-guides/linux/rustdesk.md"},
+        {"Starship" = "tool-guides/linux/starship.md"},
+        {"Megasync" = "tool-guides/linux/megasync.md"},
       ]},
   ]},
   { "Jobs" =  [
