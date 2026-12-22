@@ -5,7 +5,7 @@ description = """
 Source repository for the UVM-Collab documentation site, 
 a unified reference for verification frameworks, tools, 
 and guidelines.
-""""
+"""
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
